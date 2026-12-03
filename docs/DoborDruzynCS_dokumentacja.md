@@ -60,7 +60,10 @@
 ## 8\. Zastosowania w praktyce *(E · 4 pkt)*
 
 > FACEIT (CS2 MATCHMAKING PLATFORM) \- Wskaźnik zbalansowania meczu na platformie opiera się na „Team Rating”, który uwzględnia poziom umiejętności graczy w drużynie, to, czy drużyna składa się z graczy solo czy z całego zgranego składu, liczbę rozegranych meczów każdego gracza oraz rozrzut umiejętności w drużynie. To bardzo podobne do naszej funkcji oceny: nie liczy się tylko średnia, ale też skład i rozrzut.
-> Uwagi praktyka i decyzja:
+>
+
+Uwagi praktyka i decyzja:
+
 Materiał: Rules of Machine Learning, M. Zinkevich
 Co radzi praktyk: autor wskazuje we wstępie, że kluczowe korzyści przy budowie systemów uczenia maszynowego wynikają z dobrych funkcji i stabilnego potoku danych. Radzi również aby zacząć od prostej heurystyki, ponieważ tworzenie złożonych jest trudne w utrzymaniu.
 Jak to wygląda w naszym projekcie: w naszym projekcie od razu zastosowaliśmy algorytm genetyczny.
